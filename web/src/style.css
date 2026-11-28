@@ -360,3 +360,11 @@ svg .rejilla { stroke: rgba(148, 163, 184, 0.1); stroke-width: 1; }
 :root[data-theme="dark"] .marca img { filter: invert(1); mix-blend-mode: screen; }
 :root[data-theme="dark"] .portada-logos img.mcic { mix-blend-mode: normal; }
 :root[data-theme="dark"] .codigo { background: #0a0d12; color: #c9d1d9; }
+
+/* ---------- versión de 5 minutos ---------- */
+.tres-col.trampas .tarjeta { min-height: 0; }
+.tres-col.trampas h3 { font-size: 28px; }
+#caso h2 { max-width: 1250px; }
+#caso .cifras b { font-size: 72px; }
+.cierre-linea { margin-top: 8px; font-family: var(--serif); font-size: 30px; }
+.cierre-linea em { color: var(--ud-rojo); }

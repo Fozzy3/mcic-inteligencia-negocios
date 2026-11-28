@@ -1,6 +1,6 @@
 # Presentación interactiva
 
-Sitio que cuenta el proyecto como un Prezi: un solo lienzo con 35 marcos y una cámara que viaja entre
+Sitio que cuenta el proyecto como un Prezi. `index.html` es la versión de 5 minutos (portada + 5 marcos, uno por minuto) y `guion.html` su guion; la versión completa sigue en `completa.html` y `guion-completo.html`: un solo lienzo con 34 marcos y una cámara que viaja entre
 ellos, gráficos animados con los números reales, escenas 3D (three.js), una figura isométrica hecha con
 la skill [Anatomy](https://github.com/wheresryan22/anatomy) y la arquitectura propuesta en AWS.
 
@@ -36,7 +36,8 @@ Cada marco tiene su propia URL (`#matriz`, `#aws`…). En la consola: `presentac
 ## Estructura
 
 ```text
-index.html            los 35 marcos (contenido) y el HUD
+index.html            versión de 5 minutos (portada + 5 marcos) y el HUD
+completa.html         versión completa (34 marcos); guion.html y guion-completo.html son sus guiones
 src/main.js           motor tipo Prezi: cámara, vuelos con zoom, pasos, teclado, rueda, táctil, vista general
 src/fondo.js          fondo 3D con parallax que sigue a la cámara
 src/tres.js           escenas 3D: nube de puntos, esquema estrella, canales, cubo OLAP, Monte Carlo

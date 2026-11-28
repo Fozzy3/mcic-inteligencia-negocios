@@ -39,554 +39,100 @@
             <span><kbd>N</kbd> notas</span>
           </div>
         </div>
-        <aside class="nota">Bienvenida. Esta página es la presentación: avanza como un Prezi, de marco en marco. Cada marco explica una decisión, un concepto del curso o un resultado, con los números reales del proyecto.</aside>
+        <aside class="nota">Versión de 5 minutos: cinco marcos, uno por minuto. La versión completa (34 marcos) está en completa.html.</aside>
       </section>
 
-      <section class="frame" id="pregunta" data-x="0" data-y="1250" data-r="-2" data-cap="0" data-titulo="La pregunta">
+      <!-- ============================== 1 · EL CASO Y LOS DATOS ============================== -->
+      <section class="frame" id="caso" data-x="2400" data-y="300" data-r="-2" data-cap="1" data-titulo="El caso y los datos">
         <div class="frame-in">
-          <p class="kicker">El caso</p>
-          <h2>Una empresa que vende en línea registró a <span class="num" data-cuenta="20000">20.000</span> personas interesadas en comprar.</h2>
-          <p class="lead">Enero 2024 → abril 2026. La gerencia pregunta: <strong>¿en qué conviene invertir el próximo año?</strong></p>
-          <div class="pasos4">
-            <div class="paso4 paso" data-paso="1"><b>1</b><span>Los datos</span><small>¿qué tenemos?</small></div>
-            <div class="flecha paso" data-paso="1"></div>
-            <div class="paso4 paso" data-paso="2"><b>2</b><span>Limpieza</span><small>¿podemos confiar?</small></div>
-            <div class="flecha paso" data-paso="2"></div>
-            <div class="paso4 paso" data-paso="3"><b>3</b><span>KPI</span><small>¿cómo va el negocio?</small></div>
-            <div class="flecha paso" data-paso="3"></div>
-            <div class="paso4 paso destacado" data-paso="4"><b>4</b><span>Decisión</span><small>¿en qué invertir?</small></div>
-          </div>
-          <div class="concepto paso" data-paso="5">
-            <span class="etq">Concepto del curso</span>
-            <p><b>Inteligencia de negocios</b> es el ciclo que convierte <em>datos</em> en <em>información</em> (limpia y organizada), luego en <em>conocimiento</em> (indicadores y modelos) y por último en una <em>decisión</em> que se puede defender. Los cuatro pasos de esta presentación son ese ciclo.</p>
-          </div>
-        </div>
-        <aside class="nota">Contamos el proyecto en cuatro pasos, en el orden en que lo hicimos. Pulsa → para revelar cada paso. Al final hay un quinto: cómo llevarlo a la nube.</aside>
-      </section>
-
-      <section class="frame" id="objetivo" data-x="0" data-y="2500" data-r="2" data-cap="0" data-titulo="Objetivo">
-        <div class="frame-in">
-          <p class="kicker">Objetivo</p>
-          <h2>Decidir en qué invertir a partir de los resultados</h2>
-          <p class="lead">Recomendar a la gerencia en qué invertir el próximo año según lo que muestran los datos: cuánta ganancia extra deja cada opción y con qué riesgo.</p>
-          <h3 class="sub">Preguntas analíticas</h3>
-          <ol class="mini-conceptos">
-            <li class="paso" data-paso="1">¿Los datos son confiables para decidir? <span class="muted">Paso 2</span></li>
-            <li class="paso" data-paso="2">¿Qué canales convierten más y cuáles dejan más contribución? <span class="muted">Paso 3</span></li>
-            <li class="paso" data-paso="3">¿Qué hace que una persona compre: el canal, su puntaje o las palancas comerciales? <span class="muted">Paso 4</span></li>
-            <li class="paso" data-paso="4">¿Qué opción deja más ganancia extra con menos riesgo? <span class="muted">Paso 4</span></li>
-          </ol>
-          <div class="decisiones paso" data-paso="5">
-            <p>Cada opción termina en una de tres decisiones: <span class="sello hacer">Hacer ahora</span> <span class="sello probar">Probar primero</span> <span class="sello no">No hacer</span></p>
-          </div>
-        </div>
-        <aside class="nota">El objetivo es salir con una decisión que se pueda defender con números. Todo lo que sigue está al servicio de esa recomendación.</aside>
-      </section>
-
-      <!-- ============================== 1 · DATOS ============================== -->
-      <section class="frame capitulo" id="c1" data-x="3000" data-y="0" data-r="-3" data-cap="1" data-titulo="Paso 1 · Los datos">
-        <div class="frame-in">
-          <p class="cap-num">01</p>
-          <h2 class="cap-titulo">Los datos</h2>
-          <p class="lead">¿Qué tenemos?</p>
+          <p class="kicker">1 · El caso y los datos</p>
+          <h2>Una empresa que vende en línea registró a <span class="num" data-cuenta="20000">20.000</span> personas interesadas en comprar. ¿En qué conviene invertir el próximo año?</h2>
           <div class="cifras">
-            <div><b data-cuenta="20000">20.000</b><span>filas</span></div>
+            <div><b data-cuenta="20000">20.000</b><span>filas: una por persona</span></div>
             <div><b data-cuenta="28">28</b><span>columnas</span></div>
-            <div><b data-cuenta="28">28</b><span>meses</span></div>
-            <div><b data-cuenta="2096">2.096</b><span>ventas</span></div>
+            <div><b data-cuenta="28">28</b><span>meses · ene 2024 → abr 2026</span></div>
+            <div><b data-cuenta="2096">2.096</b><span>ventas · 1 de cada 10</span></div>
+          </div>
+          <div class="concepto paso" data-paso="1">
+            <span class="etq">La medida que usamos para todo</span>
+            <p>La <b>ganancia</b> (contribución): lo que queda de cada venta después de pagar producto, publicidad y envío. Vender más no sirve si cada venta cuesta más de lo que deja.</p>
+          </div>
+          <div class="pasos4 paso" data-paso="2">
+            <div class="paso4"><b>1</b><span>Los datos</span><small>¿qué tenemos?</small></div>
+            <div class="flecha"></div>
+            <div class="paso4"><b>2</b><span>Limpieza</span><small>¿podemos confiar?</small></div>
+            <div class="flecha"></div>
+            <div class="paso4"><b>3</b><span>KPI</span><small>¿cómo va el negocio?</small></div>
+            <div class="flecha"></div>
+            <div class="paso4 destacado"><b>4</b><span>Decisión</span><small>¿en qué invertir?</small></div>
           </div>
         </div>
-        <aside class="nota">Primero entendemos qué hay en el archivo antes de calcular nada.</aside>
-      </section>
-
-      <section class="frame" id="nube" data-x="4950" data-y="0" data-cap="1" data-titulo="20.000 puntos" data-tres="nube">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 1 · Los datos</p>
-            <h2>Cada punto es una persona</h2>
-            <p>Las 20.000 filas del archivo, dibujadas en 3D:</p>
-            <ul class="leyenda-3d">
-              <li><i class="eje">x</i> fecha en que llegó (ene 2024 → abr 2026)</li>
-              <li><i class="eje">y</i> puntaje de interés (<code>lead_score</code>, 1–99)</li>
-              <li><i class="eje">z</i> canal por el que llegó (7 canales)</li>
-              <li><i class="dot compro"></i> compró (2.096) · <i class="dot nocompro"></i> no compró</li>
-            </ul>
-            <p class="muted">Arrastra para girar. Los puntos dorados se concentran arriba: quien tiene mejor puntaje compra más.</p>
-          </div>
-          <div class="lienzo"><canvas data-canvas></canvas><div class="canal-etiquetas"></div></div>
-        </div>
-        <aside class="nota">Este gráfico no se ve en un informe impreso: sirve para sentir el tamaño del dato. 9 de cada 10 personas no compran.</aside>
-      </section>
-
-      <section class="frame" id="columnas" data-x="6900" data-y="0" data-r="3" data-cap="1" data-titulo="28 columnas, 6 preguntas" data-grafico="columnas">
-        <div class="frame-in">
-          <p class="kicker">Paso 1 · Los datos</p>
-          <h2>28 columnas que responden 6 preguntas</h2>
-          <p class="lead paso" data-paso="1">No hace falta memorizarlas: cada columna contesta una pregunta sobre la persona.</p>
-          <div class="chips-zona" data-columnas></div>
-          <p class="pie paso" data-paso="2"><span class="reloj">⏱</span> = columna que solo se conoce <b>después</b> de la venta. Las volveremos a ver en la trampa 3.</p>
-        </div>
-        <aside class="nota">Primero aparecen desordenadas, como llegan en el CSV. Al avanzar se agrupan por la pregunta que responden.</aside>
-      </section>
-
-      <section class="frame" id="fila" data-x="6900" data-y="1250" data-cap="1" data-titulo="Así se ve una fila" data-grafico="cascada">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 1 · Los datos</p>
-            <h2>Así se ve una fila</h2>
-            <div class="tarjeta fila-tx">
-              <p class="tx">TX-000104</p>
-              <p>El <b>6 de enero de 2024</b> llegó por <b>Google Ads</b> un cliente <b>Enterprise</b> de <b>España</b>. <b>Compró</b> dos días después por <b>€1.554,86</b>.</p>
-            </div>
-            <div class="concepto paso" data-paso="1">
-              <span class="etq">La medida que usamos para todo</span>
-              <p>Lo que queda después de pagar producto, publicidad y envío es la <b>ganancia</b> de la venta (en el informe, <em>contribución</em>). Vender más no sirve si cada venta cuesta más de lo que deja.</p>
-            </div>
-          </div>
-          <div class="grafico" data-svg></div>
-        </div>
-        <aside class="nota">Usaremos esta misma fila para explicar la limpieza: aquí ya hay una trampa escondida (€22).</aside>
-      </section>
-
-      <section class="frame" id="grano" data-x="4950" data-y="1250" data-r="-2" data-cap="1" data-titulo="Registrar y analizar">
-        <div class="frame-in">
-          <p class="kicker">Concepto del curso</p>
-          <h2>Los mismos datos, guardados de dos formas</h2>
-          <div class="dos-col">
-            <div class="tarjeta">
-              <h3>Para registrar</h3>
-              <p>El sistema de la tienda anota cada cosa en el momento en que pasa: llega una persona, ve la página, compra. Nuestro CSV sale de ahí.</p>
-              <p class="pie">Modelo operacional (OLTP)</p>
-            </div>
-            <div class="tarjeta acento paso" data-paso="1">
-              <h3>Para analizar</h3>
-              <p>Ordenamos esos mismos datos para contestar preguntas como ¿cuánto vendimos por canal y por mes? Es el esquema estrella que armamos en el paso 2.</p>
-              <p class="pie">Esquema estrella (OLAP)</p>
-            </div>
-          </div>
-          <div class="concepto paso" data-paso="2">
-            <span class="etq">Granularidad</span>
-            <p>Antes de sumar hay que saber qué es <b>una fila</b>. En nuestro archivo, una fila es <b>una persona interesada en comprar</b>. El gasto en publicidad, en cambio, es un dato <em>por día</em>: si lo sumamos persona por persona, lo contamos varias veces. Lo vemos en la trampa 2.</p>
-          </div>
-        </div>
-        <aside class="nota">La granularidad es lo primero que se define al modelar: si está mal, todos los totales salen mal. Los ítems 8 y 9 de la guía NovaRetail piden justamente esto.</aside>
+        <aside class="nota">Datos de CredCorp Capital, en euros. Los cuatro pasos son el ciclo de inteligencia de negocios: datos → información → conocimiento → decisión.</aside>
       </section>
 
       <!-- ============================== 2 · LIMPIEZA ============================== -->
-      <section class="frame capitulo" id="c2" data-x="3000" data-y="3200" data-r="3" data-cap="2" data-titulo="Paso 2 · Limpieza">
+      <section class="frame" id="limpieza" data-x="4800" data-y="-300" data-r="2" data-cap="2" data-titulo="Limpieza">
         <div class="frame-in">
-          <p class="cap-num">02</p>
-          <h2 class="cap-titulo">Limpieza</h2>
-          <p class="lead">¿Podemos confiar en los datos?</p>
-          <p>Seguimos la <b>arquitectura medallion</b>: el dato pasa por tres capas. Plata y oro son vistas SQL sobre la capa anterior, así que el archivo original nunca se modifica.</p>
-          <div class="tres-col medallion">
-            <div class="opcion paso" data-paso="1" style="--c:#a0612b"><h3>Bronce</h3><p><b>Dato crudo.</b> El CSV tal como llegó, sin tocar.</p></div>
-            <div class="opcion paso" data-paso="2" style="--c:#8a939f"><h3>Plata</h3><p><b>Dato limpio.</b> Tipos corregidos y 15 reglas de validación. Si una regla falla, el proceso se detiene.</p></div>
-            <div class="opcion paso" data-paso="3" style="--c:var(--ud-oro)"><h3>Oro</h3><p><b>Dato listo para decidir.</b> Cubo de KPI y esquema estrella para los tableros y el análisis.</p></div>
+          <p class="kicker">2 · Limpieza · ¿podemos confiar en los datos?</p>
+          <h2>15 reglas dieron 0 errores, pero encontramos 3 trampas</h2>
+          <p class="lead">El CSV original nunca se modifica: la limpieza son vistas SQL encima (bronce → plata → oro), y si una regla falla el proceso se detiene.</p>
+          <div class="tres-col trampas">
+            <div class="tarjeta paso" data-paso="1"><h3>€22 que no aparecen</h3><p>En <b>todas</b> las 2.096 ventas faltan €22 entre la venta, los costos y la ganancia. Es un <b>costo fijo por venta</b>, como el envío.</p><p class="pie">Tratamiento: se descuenta en todos los cálculos.</p></div>
+            <div class="tarjeta paso" data-paso="2"><h3>Un gasto que no se suma</h3><p>El gasto diario de campaña se repite en cada persona del día. Sumado, un solo día de Facebook daría <b>€15.071</b>; lo real fue <b>€328</b>.</p><p class="pie">Tratamiento: esa columna solo se promedia.</p></div>
+            <div class="tarjeta paso" data-paso="3"><h3>Ceros y datos del futuro</h3><p>Quien no compra tiene venta €0: el promedio de una venta es <b>€1.110</b>, no €116. Y el valor de la venta solo se conoce <b>después</b> de comprar.</p><p class="pie">Tratamiento: promedios solo sobre ventas; esas columnas no entran al modelo.</p></div>
           </div>
         </div>
-        <aside class="nota">Como cada capa es SQL que se puede volver a correr, el trabajo es auditable: con make run salen los mismos números.</aside>
-      </section>
-
-      <section class="frame" id="reglas" data-x="4950" data-y="3200" data-cap="2" data-titulo="15 reglas, 0 errores" data-grafico="reglas">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 2 · Limpieza</p>
-            <h2>15 reglas de validación</h2>
-            <p>Cada regla es una consulta que cuenta las filas que la rompen. Las 15 deben dar <b>0</b> antes de analizar.</p>
-            <pre class="codigo"><code><span class="c">-- sql/01_preparacion.sql</span>
-<span class="k">select</span> 'asistio_sin_invitacion',
-  <span class="k">count</span>(*) <span class="k">filter</span> (
-    <span class="k">where</span> webinar_attended
-        &gt; webinar_invited)
-<span class="k">from</span> ventas</code></pre>
-            <div class="tarjeta rojo paso" data-paso="1"><p>Cero errores <b>no</b> significa que los datos estén listos. Al revisarlos encontramos <b>tres trampas</b>.</p></div>
-          </div>
-          <div class="lista-reglas" data-reglas></div>
-        </div>
-        <aside class="nota">Valor imposible: un puntaje de 150 en una escala de 1 a 99. Dato que se contradice: alguien que asistió a un webinar sin haber sido invitado. Cuenta que no cuadra: venta menos costos distinto de la ganancia.</aside>
-      </section>
-
-      <section class="frame" id="trampa1" data-x="6900" data-y="3200" data-r="-3" data-cap="2" data-titulo="Trampa 1: €22" data-grafico="trampa1">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 2 · Trampa 1</p>
-            <h2>Un costo que no aparece</h2>
-            <p>Con la fila TX-000104 hacemos la cuenta a mano…</p>
-            <div class="tarjeta paso" data-paso="2"><p>Faltan <b>€22</b> en <b>todas</b> las 2.096 ventas y en ninguna fila sin venta. No es un error: es un <b>costo fijo por venta</b>, como el envío.</p></div>
-            <div class="tarjeta verde paso" data-paso="3"><p><b>Tratamiento:</b> lo convertimos en la regla 13 (<code>contribucion = bruta − costo − 22·venta</code>) y lo descontamos en todos los cálculos.</p></div>
-          </div>
-          <div class="cuenta" data-cuenta-trampa>
-            <div class="fila-c"><span>Venta menos costo del producto</span><b>€1.107,06</b></div>
-            <div class="fila-c"><span>− Publicidad</span><b>€9,05</b></div>
-            <div class="fila-c total"><span>Debería quedar</span><b>€1.098,01</b></div>
-            <div class="fila-c"><span>El archivo dice</span><b>€1.076,01</b></div>
-            <div class="fila-c falta paso" data-paso="1"><span>Faltan</span><b>€22,00</b></div>
-          </div>
-        </div>
-        <aside class="nota">Este hallazgo salió de perfilar los datos, no de una regla escrita de antemano. Por eso la regla 13 tiene un comentario en el SQL.</aside>
-      </section>
-
-      <section class="frame" id="trampa2" data-x="6900" data-y="4450" data-cap="2" data-titulo="Trampa 2: lo que no se suma" data-grafico="trampa2">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 2 · Trampa 2</p>
-            <h2>Un gasto que no se puede sumar</h2>
-            <p>El <b>23 de junio de 2025</b> llegaron <b>14 personas</b> por Facebook. Cada fila trae un "gasto diario de campaña" distinto, entre €993 y €1.164.</p>
-            <div class="tarjeta rojo paso" data-paso="1"><p>Si los sumamos: <b>€15.071</b> en un solo día. No tiene sentido: esa columna dice qué tan fuerte era la publicidad, no cuánto se pagó.</p></div>
-            <div class="tarjeta verde paso" data-paso="2"><p><b>Tratamiento:</b> esa columna nunca se suma, solo se promedia (tabla aparte <code>fact_gasto_campana_dia</code>). Para costos usamos el costo de cada persona: ese día, <b>€328</b>.</p></div>
-            <div class="concepto paso" data-paso="3"><span class="etq">Concepto del curso</span><p>Medidas <b>aditivas</b> (se suman por todo: ventas, costo), <b>semiaditivas</b> (no en el tiempo: saldos) y <b>no aditivas</b> (nunca: tasas, este gasto de referencia). Sumar la columna en todo el archivo daría €4,55 millones.</p></div>
-          </div>
-          <div class="grafico" data-svg></div>
-        </div>
-        <aside class="nota">Las 14 barras se apilan hasta €15.071 y luego se colapsan al costo real del día.</aside>
-      </section>
-
-      <section class="frame" id="trampa3" data-x="4950" data-y="4450" data-r="2" data-cap="2" data-titulo="Trampa 3: ceros y futuro" data-grafico="trampa3">
-        <div class="frame-in">
-          <p class="kicker">Paso 2 · Trampa 3</p>
-          <h2>Ceros que no son errores y datos del futuro</h2>
-          <div class="dos-col">
-            <div class="tarjeta">
-              <h3>Ceros que no son errores</h3>
-              <p>El 90 % no compró, y en esas filas la venta vale €0. Valor promedio de una venta:</p>
-              <div class="barras-ceros" data-ceros></div>
-            </div>
-            <div class="tarjeta">
-              <h3>Datos del futuro <span class="reloj">⏱</span></h3>
-              <p>El valor de la venta y los días que tardó solo se conocen <b>después</b> de que alguien compra. Usarlos para predecir quién compra sería hacer trampa (<b>fuga de información</b>).</p>
-              <div class="linea-tiempo" data-tiempo>
-                <div class="lt-antes"><b>Antes de la venta</b><span>canal · segmento · página · webinar · puntaje</span></div>
-                <div class="lt-hito">compra</div>
-                <div class="lt-despues"><b>Después</b><span>venta · días · margen · costo atribuido</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="tarjeta verde paso" data-paso="1"><p><b>Tratamiento:</b> los promedios de venta se calculan solo sobre ventas, y las columnas ⏱ no entran al modelo (lista explícita en <code>src/bi/model.py</code>).</p></div>
-        </div>
-        <aside class="nota">Un modelo con fuga de información parece excelente en el laboratorio y falla en producción.</aside>
-      </section>
-
-      <section class="frame" id="estrella" data-x="3000" data-y="4450" data-r="-2" data-cap="2" data-titulo="Esquema estrella 3D" data-tres="estrella">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 2 · Con los datos limpios, los organizamos</p>
-            <h2>Esquema estrella</h2>
-            <p>En el centro, <b>lo que se mide</b> (hechos). Alrededor, <b>por dónde se puede cortar</b> (dimensiones).</p>
-            <div class="info-estrella" data-info><p class="muted">Pasa el cursor por una tabla para ver qué guarda.</p></div>
-            <ul class="mini-conceptos">
-              <li><b>Dos hechos</b> con granos distintos: oportunidad y día de campaña.</li>
-              <li><b>Dimensiones compartidas</b> (fecha, canal): unen ambos hechos.</li>
-              <li><b>Dimensión basura</b> (perfil): atributos chicos juntos.</li>
-              <li><b>Control:</b> al volver a unir las tablas salen los mismos totales.</li>
-            </ul>
-          </div>
-          <div class="lienzo"><canvas data-canvas></canvas><div class="etiquetas-3d"></div></div>
-        </div>
-        <aside class="nota">Es el formato que usan Power BI o una tabla dinámica. Las tablas están en data/modelo_dimensional/.</aside>
-      </section>
-
-      <section class="frame" id="flujo" data-x="3000" data-y="5700" data-cap="2" data-titulo="El flujo completo" data-grafico="flujo">
-        <div class="frame-in">
-          <p class="kicker">Paso 2 · Cómo está construido</p>
-          <h2>Del archivo original a los resultados</h2>
-          <div class="grafico ancho" data-svg></div>
-        </div>
-        <aside class="nota">Esto es ELT: primero cargamos el dato tal cual (vista raw) y transformamos con SQL dentro del motor (DuckDB).</aside>
+        <aside class="nota">Con los datos limpios armamos un esquema estrella (oportunidades al centro; fecha, canal, cliente, campaña y página alrededor). Al volver a unir las tablas salen los mismos totales.</aside>
       </section>
 
       <!-- ============================== 3 · KPI ============================== -->
-      <section class="frame capitulo" id="c3" data-x="9900" data-y="5700" data-r="-3" data-cap="3" data-titulo="Paso 3 · KPI">
-        <div class="frame-in">
-          <p class="cap-num">03</p>
-          <h2 class="cap-titulo">KPI</h2>
-          <p class="lead">¿Cómo va el negocio?</p>
-          <div class="concepto paso" data-paso="1"><span class="etq">Concepto del curso</span><p>Una <b>métrica</b> es cualquier número. Un <b>KPI</b> es una métrica atada a un objetivo y a una decisión: si cambia, alguien hace algo distinto.</p></div>
-        </div>
-        <aside class="nota">Último año: mayo 2025 a abril 2026, comparado con los 12 meses anteriores.</aside>
-      </section>
-
-      <section class="frame" id="formulas" data-x="11850" data-y="5700" data-cap="3" data-titulo="Cómo se calcula cada KPI" data-grafico="formulas">
-        <div class="frame-in">
-          <p class="kicker">Paso 3 · KPI · Último año: mayo 2025 a abril 2026</p>
-          <h2>Cómo se calcula cada KPI</h2>
-          <div class="kpis">
-            <div class="kpi paso" data-paso="1"><span class="q">¿Cuántos compran?</span><h3>Conversión</h3><p class="formula">1.224 ventas ÷ 10.073 interesados</p><b data-valor="12.2" data-fmt="pct1">12,2 %</b></div>
-            <div class="kpi paso" data-paso="2"><span class="q">¿Cuánto vale una venta?</span><h3>Venta promedio</h3><p class="formula">€1.397.868 ÷ 1.224 ventas</p><b data-valor="1142" data-fmt="eur">€1.142</b></div>
-            <div class="kpi paso" data-paso="3"><span class="q">¿Cuánta publicidad cuesta?</span><h3>Costo por venta</h3><p class="formula">€81.156 ÷ 1.224 ventas</p><b data-valor="66" data-fmt="eur">€66</b></div>
-            <div class="kpi estrella-kpi paso" data-paso="4"><span class="q">¿Cuánto vale cada uno?</span><h3>Ganancia por interesado</h3><p class="formula">€933.999 ÷ 10.073 interesados</p><b data-valor="93" data-fmt="eur">€93</b></div>
-          </div>
-          <p class="lead paso" data-paso="5">El más útil es la <b>ganancia por interesado</b>: junta en un número si compran, cuánto pagan y cuánto costó atraerlos.</p>
-        </div>
-        <aside class="nota">Los mismos KPI se calcularon por canal, mes, país y tipo de cliente: es un cubo en formato largo.</aside>
-      </section>
-
-      <section class="frame" id="crecimiento" data-x="13800" data-y="5700" data-r="2" data-cap="3" data-titulo="KPI 1: el negocio crece" data-grafico="crecimiento">
+      <section class="frame" id="kpi" data-x="7200" data-y="300" data-r="-2" data-cap="3" data-titulo="KPI" data-grafico="crecimiento">
         <div class="frame-in dividido">
           <div class="texto">
-            <p class="kicker">Paso 3 · KPI 1</p>
-            <h2>El negocio crece</h2>
-            <p>Último año contra el anterior.</p>
-            <div class="tarjeta azul paso" data-paso="1"><p><b>Lectura:</b> los interesados suben 31 %, pero las ventas 76 %. El negocio crece porque <b>convence mejor</b> a quien llega, no porque llegue más gente.</p></div>
+            <p class="kicker">3 · KPI · último año contra el anterior</p>
+            <h2>El negocio crece porque convence mejor</h2>
+            <p>Los interesados suben <b>31 %</b>, pero las ventas <b>76 %</b>: la conversión pasa de 9,0 % a <b>12,2 %</b> y la ganancia casi se duplica.</p>
+            <div class="tarjeta azul paso" data-paso="1"><p><b>KPI clave: ganancia por interesado = €93.</b> Junta en un número si compran, cuánto pagan y cuánto costó atraerlos.</p></div>
+            <div class="tarjeta rojo paso" data-paso="2"><p><b>La publicidad pagada trae gente, no ganancia:</b> Facebook y Google traen el 39 % de los interesados y solo el 13 % de la ganancia. Al gasto máximo, cada venta cuesta <b>€853</b> en vez de €178.</p></div>
           </div>
           <div class="grafico" data-svg></div>
         </div>
-        <aside class="nota">La conversión pasa de 9,0 % a 12,2 % y el costo por venta baja 18 %.</aside>
-      </section>
-
-      <section class="frame" id="canales" data-x="13800" data-y="6950" data-cap="3" data-titulo="KPI 2: canales en 3D" data-tres="canales">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 3 · KPI 2</p>
-            <h2>La publicidad pagada trae gente, no ganancia</h2>
-            <p>Por canal: <span class="sw gris"></span> parte de los interesados y <span class="sw rojo"></span><span class="sw azul"></span> parte de la ganancia total.</p>
-            <div class="tarjeta rojo"><p><b>Facebook y Google</b> traen el <b>39 %</b> de los interesados, pero solo el <b>13 %</b> de la ganancia.</p></div>
-            <p class="muted">Arrastra para girar el gráfico.</p>
-          </div>
-          <div class="lienzo"><canvas data-canvas></canvas><div class="etiquetas-3d"></div></div>
-        </div>
-        <aside class="nota">Email y Webinar son pequeños en volumen pero concentran la ganancia.</aside>
-      </section>
-
-      <section class="frame" id="saturacion" data-x="11850" data-y="6950" data-r="-2" data-cap="3" data-titulo="KPI 2: saturación de Ads" data-grafico="saturacion">
-        <div class="frame-in">
-          <p class="kicker">Paso 3 · KPI 2 · Por nivel de gasto en publicidad</p>
-          <h2>Más gasto trae más gente, pero de peor calidad</h2>
-          <div class="dos-graficos">
-            <div><h3>Costo por venta</h3><div class="grafico" data-svg="cac"></div></div>
-            <div><h3>Ganancia por interesado</h3><div class="grafico" data-svg="cpo"></div></div>
-          </div>
-          <p class="lead">Al máximo gasto (<i>saturated</i>), cada venta cuesta <b>€853</b> en vez de €178 y cada interesado <b>pierde €3</b>.</p>
-        </div>
-        <aside class="nota">Dos gráficos y no uno con dos ejes: son medidas distintas y mezclarlas engaña.</aside>
-      </section>
-
-      <section class="frame" id="tendencia" data-x="9900" data-y="6950" data-cap="3" data-titulo="KPI 3: la conversión subió" data-grafico="tendencia">
-        <div class="frame-in">
-          <p class="kicker">Paso 3 · KPI 3 · Por mes</p>
-          <h2>La conversión subió en julio de 2025</h2>
-          <div class="grafico ancho" data-svg></div>
-          <div class="dos-col">
-            <div class="tarjeta"><p>Pasa de <b>9 %</b> a <b>13 %</b>. Coincide con dos cosas: se empezó a usar una <b>página de compra mejorada</b> y bajó el gasto excesivo en publicidad.</p></div>
-            <div class="tarjeta"><p class="muted">Con estos datos no podemos separar del todo una causa de la otra: no fue un experimento.</p></div>
-          </div>
-        </div>
-        <aside class="nota">Pasa el cursor por la línea para ver cada mes.</aside>
-      </section>
-
-      <section class="frame" id="cubo" data-x="11850" data-y="8200" data-r="2" data-cap="3" data-titulo="Concepto: el cubo" data-tres="cubo">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Concepto del curso</p>
-            <h2>El cubo: cortar, rebanar, profundizar</h2>
-            <p>Ingresos por <b>país</b> × <b>tipo de cliente</b>, como una tabla dinámica en 3D.</p>
-            <ul class="mini-conceptos">
-              <li><b>Slice</b>: fijar un país y ver solo esa fila.</li>
-              <li><b>Dice</b>: quedarse con un sub-bloque (ES y MX, B2B y Enterprise).</li>
-              <li><b>Drill-down</b>: bajar de trimestre a mes a día (dim_fecha).</li>
-              <li><b>Roll-up</b>: lo contrario, subir de nivel.</li>
-            </ul>
-            <div class="botones" data-cubo-botones>
-              <button data-modo="todo" class="activo">Todo</button>
-              <button data-modo="slice">Slice: España</button>
-              <button data-modo="dice">Dice</button>
-            </div>
-          </div>
-          <div class="lienzo"><canvas data-canvas></canvas><div class="etiquetas-3d"></div></div>
-        </div>
-        <aside class="nota">España concentra casi la mitad de los ingresos.</aside>
+        <aside class="nota">La conversión sube desde julio de 2025, cuando empezó a usarse la página de compra mejorada y bajó el gasto excesivo en publicidad. No fue un experimento: no se pueden separar del todo las dos causas.</aside>
       </section>
 
       <!-- ============================== 4 · DECISIÓN ============================== -->
-      <section class="frame capitulo" id="c4" data-x="9900" data-y="1250" data-r="3" data-cap="4" data-titulo="Paso 4 · Decisión">
-        <div class="frame-in">
-          <p class="cap-num">04</p>
-          <h2 class="cap-titulo">Decisión</h2>
-          <p class="lead">Cuatro opciones para el próximo año. Esto es lo que ya muestran los datos de cada una:</p>
-          <div class="opciones">
-            <div class="opcion paso" data-paso="1" style="--c:var(--funnel)"><h3>Mejorar la página de compra</h3><p>Llevar a todos la página nueva completa, que en el último año vio 1 de cada 5.</p><p class="dato"><b>13,8 %</b> compra con ella, frente a 11,8 % sin ella.</p></div>
-            <div class="opcion paso" data-paso="1" style="--c:var(--webinar)"><h3>Webinars</h3><p>Invitar a charlas en línea a quienes ya conocen la marca.</p><p class="dato"><b>21,0 %</b> compra quien asistió, frente a 9,7 % de quien no fue invitado.</p></div>
-            <div class="opcion paso" data-paso="1" style="--c:var(--ads)"><h3>Duplicar publicidad</h3><p>Gastar el doble en Facebook y Google.</p><p class="dato"><b>2,6 %</b> compra con la publicidad al máximo, frente a 6,7 % con gasto medio.</p></div>
-            <div class="opcion paso" data-paso="1" style="--c:var(--product)"><h3>Producto nuevo</h3><p>Ofrecer un producto premium, más caro.</p><p class="dato"><b>€2.827</b> deja cada venta, frente a €1.064, pero solo hubo 55 ventas.</p></div>
-          </div>
-          <p class="pie paso" data-paso="2">Comparar grupos no basta: quien fue al webinar ya tenía más interés (puntaje 62 frente a 56). Por eso un modelo separa el efecto de cada opción y después simulamos el próximo año.</p>
-        </div>
-        <aside class="nota">Las cuatro opciones vienen del enunciado del caso. Las cifras salen de las 20.000 oportunidades; la de la página compara solo el último año, que es cuando existió la versión completa.</aside>
-      </section>
-
-      <section class="frame" id="modelo" data-x="11850" data-y="1250" data-cap="4" data-titulo="Qué sube la compra" data-grafico="modelo">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 4 · El modelo</p>
-            <h2>Qué sube y qué baja la compra</h2>
-            <p>Un modelo de <b>regresión logística</b> compara personas parecidas que solo se diferencian en una cosa. Así mide el efecto de cada palanca por separado.</p>
-            <ul class="mini-conceptos">
-              <li>Asistir al webinar sube las chances de comprar un <b>43 %</b>.</li>
-              <li>El botón que explica el beneficio, un <b>24 %</b>; la página nueva, un <b>17 %</b>.</li>
-              <li>La publicidad al máximo las baja a <b>la mitad</b>.</li>
-              <li>La oferta del producto nuevo las baja un <b>38 %</b>, pero cada venta vale más.</li>
-            </ul>
-            <p class="pie">Datos: las 20.000 oportunidades, solo con lo que se sabe antes de la venta.</p>
-          </div>
-          <div><h3 class="sub">Cuánto cambian las chances de comprar si la persona…</h3><div class="grafico" data-svg="drivers"></div><p class="pie">Comparado con quien llega por Email, ve la página base y tiene gasto medio en publicidad.</p></div>
-        </div>
-        <aside class="nota">El producto nuevo baja la conversión, pero cada venta vale más del doble. Por eso el modelo solo no alcanza y hay que simular la ganancia.</aside>
-      </section>
-
-      <section class="frame" id="validacion" data-x="13800" data-y="1250" data-r="-2" data-cap="4" data-titulo="¿Funciona el modelo?" data-grafico="lift">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 4 · Prueba del modelo</p>
-            <h2>Acierta en 2026, un año que no vio</h2>
-            <div class="linea-entreno">
-              <div class="le-train">Aprende: 2024 – 2025 · 16.368 personas</div>
-              <div class="le-test">Prueba: 2026 · 3.632 personas</div>
-            </div>
-            <div class="cifras pequeñas">
-              <div><b data-valor="43" data-fmt="pct0">43 %</b><span>de las compras de 2026 estaba en el 20 % con mejor puntaje</span></div>
-              <div><b>3 de 4</b><span>veces le da más puntaje a quien compra que a quien no (AUC 0,745)</span></div>
-            </div>
-            <p>Para qué sirve: llamar primero a quien tiene mejor puntaje.</p>
-            <p class="pie">Datos: las 3.632 oportunidades de 2026, que el modelo no usó para aprender.</p>
-          </div>
-          <div><h3 class="sub">Cuánto compró en 2026 cada grupo, ordenados de mejor a peor puntaje</h3><div class="grafico" data-svg></div></div>
-        </div>
-        <aside class="nota">El primer grupo convierte 33,5 %, el último 1,4 %. Probar con un año futuro y no con filas al azar evita que el modelo "vea" lo que debe predecir.</aside>
-      </section>
-
-      <section class="frame" id="montecarlo" data-x="13800" data-y="0" data-cap="4" data-titulo="10.000 escenarios" data-tres="montecarlo">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 4 · Simulación</p>
-            <h2>10.000 simulaciones del próximo año</h2>
-            <p>Aplicamos cada opción a las 10.073 personas del último año y el modelo calcula cuánta ganancia extra dejaría frente a no hacer nada.</p>
-            <div class="concepto"><span class="etq">Monte Carlo</span><p>Lo que no sabemos (cuánto costará cada opción y a cuántas personas llegará) se sortea en cada escenario entre un mínimo y un máximo. El modelo se reentrena 200 veces para no depender de una sola muestra.</p></div>
-            <div class="tabla-mc" data-tabla-mc></div>
-            <p class="pie">Datos: el último año de oportunidades. Los costos y el alcance son supuestos del equipo, no vienen en el archivo.</p>
-          </div>
-          <div class="lienzo"><canvas data-canvas></canvas><div class="etiquetas-3d"></div></div>
-        </div>
-        <aside class="nota">Cada partícula que cae es un escenario. La montaña de cada opción muestra cuántos escenarios dan cada ganancia extra en 12 meses.</aside>
-      </section>
-
-      <section class="frame" id="comparador" data-x="11850" data-y="0" data-r="2" data-cap="4" data-titulo="Comparador de opciones" data-grafico="comparador">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 4 · Una figura para recordarlo</p>
-            <h2>Cada opción se mide contra no hacer nada</h2>
-            <p>Como un <b>reloj comparador</b> de taller, que mide cuánto se aparta una pieza de un bloque patrón. Aquí el patrón es seguir igual; el bloque más bajo que el patrón pierde dinero.</p>
-            <div class="botones verticales" data-comparador-botones>
-              <button data-i="0">Patrón: no hacer nada</button>
-              <button data-i="1" style="--c:var(--product)">Producto nuevo</button>
-              <button data-i="2" style="--c:var(--funnel)">Mejorar la página</button>
-              <button data-i="3" style="--c:var(--webinar)">Webinars</button>
-              <button data-i="4" style="--c:var(--ads)">Duplicar publicidad</button>
-            </div>
-          </div>
-          <iframe class="figura-anatomy" data-src="anatomy/comparador.html" title="Comparador de opciones" loading="lazy"></iframe>
-        </div>
-        <aside class="nota">El bloque de publicidad queda por debajo del patrón: duplicar la publicidad pierde dinero.</aside>
-      </section>
-
-      <section class="frame" id="matriz" data-x="9900" data-y="0" data-cap="4" data-titulo="De los números a la decisión" data-grafico="matriz">
+      <section class="frame" id="decision" data-x="9600" data-y="-300" data-r="2" data-cap="4" data-titulo="Decisión" data-grafico="matriz">
         <div class="frame-in dividido">
           <div><div class="grafico" data-svg></div></div>
           <div class="texto">
-            <p class="kicker">Paso 4 · Resultado</p>
-            <h2>La página mejorada es la apuesta más segura</h2>
-            <p>Punto: ganancia extra esperada en 12 meses. Barra: del escenario malo (p10) al bueno (p90). A la derecha: probabilidad de perder dinero.</p>
+            <p class="kicker">4 · Decisión · ganancia extra en 12 meses</p>
+            <h2>Cuatro opciones, 10.000 escenarios cada una</h2>
+            <p>Un modelo de <b>regresión logística</b> mide qué sube la compra (acierta en 2026, un año que no vio: AUC 0,745). Con él simulamos cada opción con costos y alcance inciertos (<b>Monte Carlo</b>).</p>
             <div class="decisiones">
-              <p class="paso" data-paso="1"><span class="sello hacer">Hacer ahora</span> Página mejorada: €120 mil y ningún escenario con pérdida.</p>
-              <p class="paso" data-paso="2"><span class="sello probar">Probar primero</span> Producto nuevo: €175 mil, pero se apoya en solo 55 ventas.</p>
-              <p class="paso" data-paso="3"><span class="sello probar">Probar primero</span> Webinars: €32 mil, siempre que cuesten menos de €48 mil al año.</p>
-              <p class="paso" data-paso="4"><span class="sello no">No hacer</span> Duplicar publicidad: pierde €101 mil en promedio y pierde dinero en el 99,5 % de los escenarios.</p>
+              <p class="paso" data-paso="1"><span class="sello hacer">Hacer ahora</span> Página mejorada: +€120 mil y ningún escenario con pérdida.</p>
+              <p class="paso" data-paso="2"><span class="sello probar">Probar primero</span> Producto nuevo: +€175 mil, pero solo 55 ventas de evidencia.</p>
+              <p class="paso" data-paso="3"><span class="sello probar">Probar primero</span> Webinars: +€32 mil, si cuestan menos de €48 mil al año.</p>
+              <p class="paso" data-paso="4"><span class="sello no">No hacer</span> Duplicar publicidad: −€101 mil; pierde en el 99,5 % de los escenarios.</p>
             </div>
-            <p class="pie">Datos: los 10.000 escenarios de cada opción.</p>
           </div>
         </div>
-        <aside class="nota">La página y el producto no compiten: la página sube cuántos compran y el producto sube cuánto vale cada venta.</aside>
+        <aside class="nota">Punto: ganancia extra esperada. Barra: del escenario malo (p10) al bueno (p90). A la derecha: probabilidad de perder dinero.</aside>
       </section>
 
-      <section class="frame" id="sensibilidad" data-x="9900" data-y="-1250" data-r="-2" data-cap="4" data-titulo="¿Y si cuesta más?" data-grafico="sensibilidad">
-        <div class="frame-in dividido">
-          <div class="texto">
-            <p class="kicker">Paso 4 · ¿Y si nos equivocamos en el costo?</p>
-            <h2>Si el producto cuesta más de €84 mil, gana la página</h2>
-            <p>Antes de pagar su lanzamiento, el producto deja <b>€204 mil</b> esperados. La página mejorada deja <b>€120 mil</b> ya pagada. Mueve el costo y mira cuál gana.</p>
-            <label class="deslizador">Costo de lanzar el producto: <b data-costo>€28 mil</b>
-              <input type="range" min="10" max="150" value="28" step="1" data-rango />
-            </label>
-            <div class="tarjeta oro" data-veredicto></div>
-            <p class="pie">Datos: la ganancia esperada de la simulación; el costo de lanzamiento es un supuesto.</p>
-          </div>
-          <div class="grafico" data-svg></div>
-        </div>
-        <aside class="nota">El costo de lanzamiento es el supuesto más incierto. Por eso recomendamos probar el producto antes de lanzarlo a todos.</aside>
-      </section>
-
-      <section class="frame" id="recomendacion" data-x="11850" data-y="-1250" data-cap="4" data-titulo="Recomendación">
+      <!-- ============================== 5 · RECOMENDACIÓN ============================== -->
+      <section class="frame" id="recomendacion" data-x="11550" data-y="-300" data-cap="4" data-titulo="Recomendación">
         <div class="frame-in">
-          <p class="kicker">Lo que le decimos a la gerencia</p>
+          <p class="kicker">5 · Lo que le decimos a la gerencia</p>
           <h2>Recomendación</h2>
           <div class="tres-col recomendacion">
-            <div class="tarjeta azul paso" data-paso="1"><h3>Hacer ahora</h3><ol><li>Llevar la página mejorada a todos, salvo a un grupo de comparación. <span class="porque">+€120 mil, 0 % de riesgo.</span></li><li>Llamar primero a quien tiene mejor puntaje. <span class="porque">El 20 % mejor puntuado hizo el 43 % de las compras.</span></li></ol></div>
-            <div class="tarjeta oro paso" data-paso="2"><h3>Probar primero</h3><ol><li>Producto nuevo: un trimestre de piloto con pocos clientes. <span class="porque">+€175 mil, pero solo 55 ventas de evidencia.</span></li><li>Webinars, si cuestan menos de €48 mil al año. <span class="porque">+€32 mil esperados.</span></li></ol></div>
-            <div class="tarjeta rojo paso" data-paso="3"><h3>No hacer</h3><p>Duplicar la publicidad. <span class="porque">Pierde €101 mil; con la publicidad al máximo solo compra el 2,6 %.</span></p></div>
+            <div class="tarjeta azul paso" data-paso="1"><h3>Hacer ahora</h3><ol><li>Llevar la página mejorada a todos, salvo a un grupo de comparación. <span class="porque">+€120 mil, 0 % de riesgo.</span></li><li>Llamar primero a quien tiene mejor puntaje. <span class="porque">El 20 % mejor puntuado hizo el 43 % de las compras de 2026.</span></li></ol></div>
+            <div class="tarjeta oro paso" data-paso="1"><h3>Probar primero</h3><ol><li>Producto nuevo: un trimestre de piloto. <span class="porque">Si lanzarlo cuesta más de €84 mil, gana la página.</span></li><li>Webinars, si cuestan menos de €48 mil al año.</li></ol></div>
+            <div class="tarjeta rojo paso" data-paso="1"><h3>No hacer</h3><p>Duplicar la publicidad. <span class="porque">Pierde €101 mil; con la publicidad al máximo solo compra el 2,6 %.</span></p></div>
           </div>
+          <p class="pie paso" data-paso="2"><b>Límites:</b> el producto se apoya en 55 ventas, al webinar va quien quiere (no fue un experimento) y los costos de cada opción son supuestos nuestros.</p>
+          <p class="lead cierre-linea paso" data-paso="3"><em>Gracias.</em> Preguntas y discusión.</p>
         </div>
-        <aside class="nota">Con el grupo de comparación, dentro de un año sabremos cuánto aportó de verdad la página.</aside>
-      </section>
-
-      <section class="frame" id="limites" data-x="13800" data-y="-1250" data-r="2" data-cap="4" data-titulo="¿Qué tan firmes son?">
-        <div class="frame-in">
-          <p class="kicker">Lo que podría cambiar la conclusión</p>
-          <h2>¿Qué tan firmes son estos números?</h2>
-          <div class="dos-col">
-            <div class="tarjeta"><h3>Poca evidencia del producto</h3><p>Se ofreció a 554 personas y se vendió 55 veces, así que sus €175 mil pueden ser optimistas.</p></div>
-            <div class="tarjeta"><h3>No fueron experimentos</h3><p>Al webinar va quien quiere, y esa gente ya tenía más puntaje (62 frente a 56). Su efecto real puede ser menor.</p></div>
-            <div class="tarjeta oro"><h3>Costos supuestos</h3><p>El costo y el alcance de cada opción los estimamos nosotros. Si el producto cuesta más de €84 mil, gana la página.</p></div>
-            <div class="tarjeta"><h3>Un solo período</h3><p>Los datos de CredCorp Capital cubren enero 2024 a abril 2026. Las conclusiones valen para ese período y hay que revisarlas cuando lleguen datos nuevos.</p></div>
-          </div>
-        </div>
-        <aside class="nota">Una recomendación que no dice cuándo deja de valer no se puede defender.</aside>
-      </section>
-
-      <!-- ============================== 5 · NUBE ============================== -->
-      <section class="frame capitulo" id="c5" data-x="16600" data-y="-1250" data-r="-3" data-cap="5" data-titulo="Paso 5 · A la nube">
-        <div class="frame-in">
-          <p class="cap-num">05</p>
-          <h2 class="cap-titulo">A la nube</h2>
-          <p class="lead">Hoy todo corre en un portátil con <code>make run</code>. ¿Cómo se vería en producción, cada mes, sin que nadie lo ejecute a mano?</p>
-          <div class="concepto"><span class="etq">Concepto</span><p>Un <b>data lake</b> guarda el dato crudo tal cual (zona <i>raw</i>) y versiones limpias (zona <i>curada</i>); un <b>data warehouse</b> sirve el esquema estrella a los tableros; un <b>orquestador</b> encadena los pasos y se detiene si algo falla.</p></div>
-        </div>
-        <aside class="nota">Propuesta de arquitectura, no implementada: muestra cómo cada pieza del proyecto tiene un equivalente administrado en AWS.</aside>
-      </section>
-
-      <section class="frame grande" id="aws" data-x="16600" data-y="400" data-s="1.25" data-cap="5" data-titulo="Arquitectura en AWS" data-grafico="aws">
-        <div class="frame-in">
-          <div class="aws-cabecera">
-            <div>
-              <p class="kicker">Paso 5 · Arquitectura propuesta</p>
-              <h2>El mismo flujo, en AWS</h2>
-            </div>
-            <div class="aws-paso" data-aws-texto><b>Pulsa → para recorrer el flujo</b><span>Cada paso enciende los servicios que intervienen.</span></div>
-          </div>
-          <div class="aws-diagrama" data-aws></div>
-        </div>
-        <aside class="nota">Los números ①–⑥ del diagrama siguen el recorrido del dato. Las líneas punteadas son de control (quién ordena qué), la roja es la alerta.</aside>
-      </section>
-
-      <!-- ============================== CIERRE ============================== -->
-      <section class="frame portada cierre" id="cierre" data-x="16600" data-y="1900" data-r="-2" data-cap="6" data-titulo="Gracias">
-        <div class="frame-in">
-          <img src="img/EscudoUD.png" alt="" class="escudo-cierre" />
-          <h1 class="titulo-grande"><span class="linea"><em>Gracias</em></span></h1>
-          <p class="lead">Preguntas y discusión</p>
-          <p class="autores">Juan Felipe Rodríguez Galindo · Carlos Stiven Mora Hoyos</p>
-          <p class="muted">Maestría en Ciencias de la Información y las Comunicaciones · Inteligencia de Negocios</p>
-          <div class="botones"><button data-ir="mapa">Ver el mapa completo</button><button data-ir="portada">Volver al inicio</button></div>
-        </div>
-        <aside class="nota">Fin. Pulsa O para ver todo el recorrido.</aside>
+        <aside class="nota">Con el grupo de comparación, dentro de un año sabremos cuánto aportó de verdad la página. Pulsa O para ver el mapa si hay preguntas de una parte.</aside>
       </section>
     </div>
   </main>
@@ -620,7 +166,7 @@
         <li><kbd>←</kbd> <kbd>rueda ↑</kbd> anterior</li>
         <li><kbd>O</kbd> vista general del recorrido · clic en un marco para ir</li>
         <li><kbd>N</kbd> notas del presentador · <kbd>F</kbd> pantalla completa · <kbd>T</kbd> modo claro / oscuro</li>
-        <li><kbd>1</kbd>…<kbd>5</kbd> saltar a cada paso</li>
+        <li><kbd>1</kbd>…<kbd>4</kbd> saltar a cada paso</li>
         <li>En los gráficos 3D: arrastra para girar</li>
       </ul>
       <button data-accion="ayuda">Entendido</button>
