@@ -53,7 +53,8 @@ def main() -> None:
     ads = con.sql("select * from ads_niveles").df()
     kpi.to_csv(OUT / "kpi.csv", index=False)
     ads.to_csv(OUT / "ads_niveles.csv", index=False)
-    con.sql("select * from crecimiento").df().to_csv(OUT / "crecimiento.csv", index=False)
+    crec = con.sql("select * from crecimiento").df()
+    crec.to_csv(OUT / "crecimiento.csv", index=False)
     con.sql("""pivot (select geo_region as region, customer_segment, revenue_eur from ventas)
                on customer_segment using round(sum(revenue_eur)) group by region order by region""") \
         .df().to_csv(OUT / "pivote_ingresos_region_segmento.csv", index=False)
@@ -74,6 +75,7 @@ def main() -> None:
     res.to_csv(OUT / "montecarlo_resumen.csv", index=False)
 
     plots.all_figures(kpi, ads, check["lift"], res, FIG)
+    plots.tablero(kpi, crec, ROOT / "web" / "public" / "img" / "tablero_kpi.png")
 
     pd.set_option("display.width", 200)
     print(val.to_string(index=False), "\n")

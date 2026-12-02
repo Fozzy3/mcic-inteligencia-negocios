@@ -142,6 +142,70 @@ def montecarlo(res, path):
     _save(fig, path)
 
 
+def tablero(kpi, crec, path):
+    """One-page KPI dashboard (layout of taller 4): last-year cards on top, four charts below."""
+    c = crec.set_index("indicador")
+    ganancia = c.loc["contribucion_eur"] / c.loc["oportunidades"]
+    tarjetas = [  # name, last year, previous, format, lower is better
+        ("Conversión", c.loc["conversion", "actual"], c.loc["conversion", "anterior"], pct, False),
+        ("Venta promedio", c.loc["ticket_medio_eur", "actual"], c.loc["ticket_medio_eur", "anterior"], eur, False),
+        ("Costo por venta", c.loc["cac_eur", "actual"], c.loc["cac_eur", "anterior"], eur, True),
+        ("Ganancia por interesado", ganancia.actual, ganancia.anterior, eur, False),
+    ]
+    fig = plt.figure(figsize=(16, 9.6))
+    g = fig.add_gridspec(3, 4, height_ratios=[0.8, 1.6, 1.6], hspace=0.5, wspace=0.4)
+    fig.suptitle("Tablero de KPI · CredCorp Capital · enero 2024 – abril 2026",
+                 x=0.06, ha="left", fontsize=16, fontweight="bold")
+
+    for i, (nombre, actual, anterior, fmt, menos_es_mejor) in enumerate(tarjetas):
+        ax = fig.add_subplot(g[0, i])
+        ax.axis("off")
+        ax.add_patch(plt.Rectangle((0, 0), 1, 1, transform=ax.transAxes, fc="#F4FAFD", ec=BLUE, lw=1.2))
+        cambio = (f"{(actual - anterior) * 100:+.1f} pts".replace(".", ",") if fmt is pct
+                  else f"{(actual / anterior - 1) * 100:+.0f} %")
+        bueno = (actual < anterior) == menos_es_mejor
+        ax.text(0.5, 0.66, fmt(actual), ha="center", va="center", fontsize=24, color=BLUE, fontweight="bold")
+        ax.text(0.5, 0.36, nombre, ha="center", va="center", fontsize=12)
+        ax.text(0.5, 0.13, f"{cambio} vs año anterior", ha="center", va="center", fontsize=10,
+                color="#1a8a4e" if bueno else "#d42a2f")
+    fig.text(0.06, 0.92, "Tarjetas: último año (mayo 2025 – abril 2026) contra el anterior.", color=INK2, fontsize=10)
+
+    d = kpi[kpi.dimension == "mes"].sort_values("valor")
+    ax = fig.add_subplot(g[1, :2])
+    ax.plot(d.valor, d.ingresos_eur, color=BLUE, lw=2, label="Ingresos")
+    ax.plot(d.valor, d.contribucion_eur, color=ORANGE, lw=2, label="Ganancia")
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda x, _: mil(x)))
+    ax.set_ylim(0, None)
+    ax.set_xticks(range(0, len(d), 3), d.valor.iloc[::3], rotation=45)
+    ax.legend(frameon=False, loc="upper left")
+    ax.set_title("Ingresos y ganancia por mes")
+
+    d = kpi[kpi.dimension == "trimestre"].sort_values("valor")
+    ax = fig.add_subplot(g[1, 2:])
+    ax.plot(d.valor, d.conversion, color=BLUE, lw=2, marker="o", label="Conversión")
+    ax.plot(d.valor, d.pct_funnel_completo, color=ORANGE, lw=2, marker="o", label="Con página mejorada")
+    ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
+    ax.set_xticks(range(len(d)), [v + ("*" if v == "2026Q2" else "") for v in d.valor], rotation=45)
+    ax.legend(frameon=False, loc="upper left")
+    ax.set_title("Conversión y adopción de la página mejorada, por trimestre")
+
+    d = kpi[kpi.dimension == "canal"].sort_values("contribucion_por_oportunidad")
+    pagado = ["#d42a2f" if "Ads" in v else BLUE for v in d.valor]  # Facebook Ads, Google Ads
+    for col, pos, titulo in [("contribucion_por_oportunidad", g[2, :2], "Ganancia por interesado, por canal"),
+                             ("cac_eur", g[2, 2:], "Costo de publicidad por venta, por canal")]:
+        ax = fig.add_subplot(pos)
+        ax.barh(d.valor, d[col], color=pagado, height=0.6)
+        for y, v in enumerate(d[col]):
+            ax.text(v, y, f"  {eur(v)}", va="center", color=INK2, fontsize=10)
+        ax.set_xlim(0, d[col].max() * 1.25)
+        ax.xaxis.set_major_formatter(EUR)
+        ax.grid(axis="y", visible=False)
+        ax.set_title(titulo)
+    fig.text(0.06, 0.03, "En rojo, la publicidad pagada (Facebook Ads y Google Ads).  * 2026Q2: solo abril.", color=INK2, fontsize=10)
+    fig.savefig(path, dpi=150, bbox_inches="tight")
+    plt.close(fig)
+
+
 def all_figures(kpi, ads, lift_df, res, out: Path) -> None:
     out.mkdir(parents=True, exist_ok=True)
     mensual(kpi, out / "0_evolucion_mensual.png")

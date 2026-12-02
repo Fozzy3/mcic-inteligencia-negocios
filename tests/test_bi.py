@@ -156,3 +156,15 @@ def test_unit_value_is_per_segment_and_offer():
     u = model.unit_values(pd.DataFrame(rows))
     assert u[("SMB", 0)] == 58.0          # 80 - 22
     assert u[("Enterprise", 0)] == 200.0  # 222 - 22
+
+
+def test_kpi_dashboard_is_drawn_from_kpi_and_growth(tmp_path):
+    from bi import plots
+
+    rows = [{**ROW, "transaction_id": "TX-1", "date": "2025-06-01", "month": "2025-06", "quarter": "2025Q2"},
+            {**ROW, "transaction_id": "TX-2", "date": "2026-03-01", "month": "2026-03", "quarter": "2026Q1",
+             "channel": "Google Ads", "ad_budget_level": "medium"}]
+    con = con_from(rows)
+    out = tmp_path / "tablero.png"
+    plots.tablero(con.sql("select * from kpi").df(), con.sql("select * from crecimiento").df(), out)
+    assert out.read_bytes()[:8] == b"\x89PNG\r\n\x1a\n"
